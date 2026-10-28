@@ -1,6 +1,6 @@
 # DevOps Capstone Project - Account Management Service
 
-[![Build Status](https://github.com/riddhesh-ture/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)](https://github.com/riddhesh-ture/devops-capstone-project/actions/workflows/ci-build.yaml)
+[![Build Status](https://github.com/riddhesh-ture/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg?branch=main)](https://github.com/riddhesh-ture/devops-capstone-project/actions/workflows/ci-build.yaml)
 
 This repository contains the RESTful Account Management Microservice developed as part of the IBM DevOps and Software Engineering Capstone Project.
 
