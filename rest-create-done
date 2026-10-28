@@ -1,0 +1,9 @@
+curl -X POST -H "Content-Type: application/json" -d '{"name":"John Doe","email":"johndoe@example.com","address":"123 Main St, New York, NY","phone_number":"555-123-4567"}' http://localhost:8080/accounts
+{
+  "address": "123 Main St, New York, NY",
+  "date_joined": "2023-01-15",
+  "email": "johndoe@example.com",
+  "id": 1,
+  "name": "John Doe",
+  "phone_number": "555-123-4567"
+}

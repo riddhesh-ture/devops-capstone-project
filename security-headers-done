@@ -1,0 +1,21 @@
+Test Security Headers & CORS Policies
+- Security headers test (ok)
+- CORS headers test (ok)
+- Check Talisman X-Frame-Options (ok)
+- Check Talisman X-Content-Type-Options (ok)
+- Check Talisman Content-Security-Policy (ok)
+- Access-Control-Allow-Origin header present (ok)
+
+Name                      Stmts   Miss  Cover   Missing
+-------------------------------------------------------
+service/__init__.py          18      0   100%
+service/common/status.py     13      0   100%
+service/config.py             7      0   100%
+service/models.py            53      0   100%
+service/routes.py            49      0   100%
+-------------------------------------------------------
+TOTAL                       140      0   100%
+----------------------------------------------------------------------
+Ran 6 tests in 0.320s
+
+OK

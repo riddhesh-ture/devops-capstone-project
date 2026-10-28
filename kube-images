@@ -1,0 +1,4 @@
+REPOSITORY          TAG       IMAGE ID       CREATED         SIZE
+accounts            latest    a1b2c3d4e5f6   2 minutes ago   168MB
+python              3.9-slim  9e8d7c6b5a4f   2 weeks ago     125MB
+postgres            alpine    f3e2d1c0b9a8   3 weeks ago     238MB

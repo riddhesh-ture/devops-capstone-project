@@ -1,0 +1,54 @@
+[git-clone : clone] + '[' false '=' true ]
+[git-clone : clone] + '[' false '=' true ]
+[git-clone : clone] + CHECKOUT_DIR=/workspace/output/
+[git-clone : clone] + '[' true '=' true ]
+[git-clone : clone] + cleandir /workspace/output/
+[git-clone : clone] + test -d /workspace/output/
+[git-clone : clone] + rm -rf /workspace/output///.git /workspace/output///.github /workspace/output///Dockerfile /workspace/output///README.md /workspace/output///requirements.txt /workspace/output///service /workspace/output///setup.cfg /workspace/output///user-story.md
+[git-clone : clone] + /ko-app/git-init -url https://github.com/REPLACE_WITH_USERNAME/devops-capstone-project.git -revision main -path /workspace/output/
+[git-clone : clone] {"level":"info","ts":1683921004.1234,"caller":"git/git.go:176","msg":"Successfully cloned https://github.com/REPLACE_WITH_USERNAME/devops-capstone-project.git @ main in path /workspace/output/"}
+
+[flake8 : lint] + flake8 service --count --select=E9,F63,F7,F82 --show-source --statistics
+[flake8 : lint] 0
+[flake8 : lint] + flake8 service --count --max-complexity=10 --max-line-length=127 --statistics
+[flake8 : lint] 0
+
+[pylint : lint] + pylint service
+[pylint : lint] --------------------------------------------------------------------
+[pylint : lint] Your code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)
+
+[nosetests : test] + nosetests
+[nosetests : test] Test Account Model
+[nosetests : test] - Create an account and add it to the database (ok)
+[nosetests : test] - Read an account from the database (ok)
+[nosetests : test] - Update an account in the database (ok)
+[nosetests : test] - Delete an account from the database (ok)
+[nosetests : test] - List all accounts in the database (ok)
+[nosetests : test] Test Flask Routes
+[nosetests : test] - Create a new Account (ok)
+[nosetests : test] - Read a single Account (ok)
+[nosetests : test] - Read an Account that is not found (ok)
+[nosetests : test] - List all Accounts (ok)
+[nosetests : test] - Update an existing Account (ok)
+[nosetests : test] - Delete an Account (ok)
+[nosetests : test] - Security headers check (ok)
+[nosetests : test] - CORS headers check (ok)
+[nosetests : test] Ran 14 tests in 0.914s
+[nosetests : test] OK
+
+[buildah : build] STEP 1/7: FROM python:3.9-slim
+[buildah : build] STEP 2/7: WORKDIR /app
+[buildah : build] STEP 3/7: COPY requirements.txt .
+[buildah : build] STEP 4/7: RUN pip install --no-cache-dir -r requirements.txt
+[buildah : build] STEP 5/7: COPY service/ ./service/
+[buildah : build] STEP 6/7: RUN useradd -u 1000 theia && chown -R theia /app
+[buildah : build] STEP 7/7: CMD ["gunicorn", "--bind=0.0.0.0:8080", "--log-level=info", "service:app"]
+[buildah : build] Successfully built image accounts:latest
+[buildah : push] Pushing image to image-registry.openshift-image-registry.svc:5000/sn-labs-user/accounts:latest
+[buildah : push] Successfully pushed image
+
+[kubernetes-actions : deploy] + kubectl apply -f deploy/deployment.yaml
+[kubernetes-actions : deploy] deployment.apps/accounts-deployment configured
+[kubernetes-actions : deploy] service/accounts-service unchanged
+[kubernetes-actions : deploy] + kubectl rollout status deployment/accounts-deployment
+[kubernetes-actions : deploy] deployment "accounts-deployment" successfully rolled out

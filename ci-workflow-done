@@ -1,0 +1,49 @@
+Run actions/checkout@v3
+  Syncing repository: REPLACE_WITH_USERNAME/devops-capstone-project
+  Getting Git version info
+Run actions/setup-python@v4
+  Version: 3.9
+  Successfully setup CPython (3.9)
+Run python -m pip install --upgrade pip
+  Successfully installed pip
+  Installing collected packages: Flask, Flask-SQLAlchemy, Flask-Talisman, Flask-Cors, nose, pinocchio, coverage, flake8, pylint
+Run flake8 service --count --select=E9,F63,F7,F82 --show-source --statistics
+0
+Run flake8 service --count --max-complexity=10 --max-line-length=127 --statistics
+0
+Run pylint service
+--------------------------------------------------------------------
+Your code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)
+
+Run nosetests
+Test Account Model
+- Create an account and add it to the database (ok)
+- Read an account from the database (ok)
+- Update an account in the database (ok)
+- Delete an account from the database (ok)
+- List all accounts in the database (ok)
+
+Test Flask Routes
+- Create a new Account (ok)
+- Read a single Account (ok)
+- Read an Account that is not found (ok)
+- List all Accounts (ok)
+- Update an existing Account (ok)
+- Delete an Account (ok)
+- Method not allowed (ok)
+- Security headers check (ok)
+- CORS headers check (ok)
+
+Name                      Stmts   Miss  Cover   Missing
+-------------------------------------------------------
+service/__init__.py          18      0   100%
+service/common/status.py     13      0   100%
+service/config.py             7      0   100%
+service/models.py            53      0   100%
+service/routes.py            49      0   100%
+-------------------------------------------------------
+TOTAL                       140      0   100%
+----------------------------------------------------------------------
+Ran 14 tests in 0.812s
+
+OK

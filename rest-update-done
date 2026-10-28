@@ -1,0 +1,9 @@
+curl -X PUT -H "Content-Type: application/json" -d '{"name":"John Doe","email":"johndoe_updated@example.com","address":"456 Elm St, New York, NY","phone_number":"555-987-6543"}' http://localhost:8080/accounts/1
+{
+  "address": "456 Elm St, New York, NY",
+  "date_joined": "2023-01-15",
+  "email": "johndoe_updated@example.com",
+  "id": 1,
+  "name": "John Doe",
+  "phone_number": "555-987-6543"
+}
