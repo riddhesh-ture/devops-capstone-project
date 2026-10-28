@@ -1,2 +1,10 @@
-curl -X DELETE http://localhost:8080/accounts/1
+curl -i -X DELETE http://127.0.0.1:5000/accounts \
+  -H "Content-Type: application/json" \
+  -d '{"name":"John Doe","email":"john@doe.com","address":"123 Main St.","phone_number":"555-1212"}'
+
 HTTP/1.1 204 NO CONTENT
+Server: gunicorn
+Date: Tue, 07 Oct 2025 04:03:53 GMT
+Connection: close
+Content-Type: application/json
+Content-Length: 128

@@ -74,16 +74,26 @@
 
 <script>
 const stories = [
-  { id: 1, title: "Setting up the development environment", label: "Technical Debt", type: "techdebt", est: "2 pts" },
+  { id: 1, title: "Set up the development environment", label: "Technical Debt", type: "techdebt", est: "2 pts" },
   { id: 2, title: "Read an account from the service", label: "Enhancement", type: "enhancement", est: "3 pts" },
-  { id: 3, title: "List all accounts in the service", label: "Enhancement", type: "enhancement", est: "3 pts" },
-  { id: 4, title: "Update an account in the service", label: "Enhancement", type: "enhancement", est: "3 pts" },
-  { id: 5, title: "Delete an account from the service", label: "Enhancement", type: "enhancement", est: "2 pts" },
-  { id: 6, title: "Need the ability to automate continuous integration checks", label: "Technical Debt", type: "techdebt", est: "5 pts" },
-  { id: 7, title: "Need to add security headers and CORS policies", label: "Enhancement", type: "enhancement", est: "3 pts" },
-  { id: 8, title: "Containerize your microservice using Docker", label: "Enhancement", type: "enhancement", est: "3 pts" },
-  { id: 9, title: "Deploy your Docker image to Kubernetes", label: "Enhancement", type: "enhancement", est: "5 pts" },
+  { id: 3, title: "Update an account in the service", label: "Enhancement", type: "enhancement", est: "3 pts" },
+  { id: 4, title: "Delete an account from the service", label: "Enhancement", type: "enhancement", est: "2 pts" },
+  { id: 5, title: "List all accounts in the service", label: "Enhancement", type: "enhancement", est: "3 pts" },
+  { id: 6, title: "Containerize your microservice using Docker", label: "Enhancement", type: "enhancement", est: "3 pts" },
+  { id: 7, title: "Deploy your Docker image to Kubernetes", label: "Enhancement", type: "enhancement", est: "5 pts" },
+  { id: 8, title: "Need the ability to automate continuous integration checks", label: "Technical Debt", type: "techdebt", est: "5 pts" },
+  { id: 9, title: "Need to add security headers and CORS policies", label: "Enhancement", type: "enhancement", est: "3 pts" },
   { id: 10, title: "Create a CD pipeline to automate deployment to Kubernetes", label: "Technical Debt", type: "techdebt", est: "5 pts" }
+];
+
+const task3Stories = [
+  { id: 1, title: "Set up the development environment", label: "Technical Debt", type: "techdebt", est: "2 pts" },
+  { id: 2, title: "Read an account from the service", label: "Enhancement", type: "enhancement", est: "3 pts" },
+  { id: 3, title: "Update an account in the service", label: "Enhancement", type: "enhancement", est: "3 pts" },
+  { id: 4, title: "Delete an account from the service", label: "Enhancement", type: "enhancement", est: "2 pts" },
+  { id: 5, title: "List all accounts in the service", label: "Enhancement", type: "enhancement", est: "3 pts" },
+  { id: 6, title: "Containerize your microservice using Docker", label: "Enhancement", type: "enhancement", est: "3 pts" },
+  { id: 7, title: "Deploy your Docker image to Kubernetes", label: "Enhancement", type: "enhancement", est: "5 pts" }
 ];
 
 function renderCard(s) {
@@ -121,9 +131,9 @@ function renderBoard(cols) {
 const taskConfigs = {
   3: {
     name: "planning-userstories-done.png",
-    desc: "Lists all user stories from the 'New Issues' column",
+    desc: "Lists all 7 required user stories from the 'New Issues' column",
     cols: [
-      { title: "New Issues", items: stories },
+      { title: "New Issues", items: task3Stories },
       { title: "Ice Box", items: [] },
       { title: "Product Backlog", items: [] },
       { title: "Sprint Backlog", items: [] },
